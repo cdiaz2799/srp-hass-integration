@@ -1,6 +1,7 @@
 {
   "domain": "srp_usage",
   "name": "SRP Usage",
+  "categories": ["energy.meters_monitoring"],
   "codeowners": ["@cdiaz2799"],
   "config_flow": true,
   "dependencies": ["recorder"],
