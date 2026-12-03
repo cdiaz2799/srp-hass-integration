@@ -1,0 +1,50 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to SRP",
+        "description": "Use the account ID (9 digits) and the login you use at myaccount.srpnet.com.",
+        "data": {
+          "account_id": "Account ID",
+          "username": "Username",
+          "password": "Password",
+          "history_days": "Days of history to import"
+        },
+        "data_description": {
+          "history_days": "How far back to backfill hourly usage the first time. Later updates are incremental."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-enter your SRP login",
+        "description": "SRP rejected the saved credentials. Enter your current login.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_account_id": "The account ID must be exactly 9 digits.",
+      "invalid_auth": "SRP rejected the username or password.",
+      "cannot_connect": "Could not reach SRP. Try again later.",
+      "unknown": "SRP returned an unexpected response. It may be blocking automated logins."
+    },
+    "abort": {
+      "already_configured": "This SRP account is already configured.",
+      "reauth_successful": "Re-authentication was successful."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "yesterday_energy": {
+        "name": "Yesterday {bucket} energy"
+      },
+      "yesterday_cost": {
+        "name": "Yesterday {bucket} cost"
+      },
+      "last_data": {
+        "name": "Latest data"
+      }
+    }
+  }
+}

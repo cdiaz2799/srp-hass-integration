@@ -1,0 +1,13 @@
+{
+  "domain": "srp_usage",
+  "name": "SRP Usage",
+  "codeowners": ["@cdiaz2799"],
+  "config_flow": true,
+  "dependencies": ["recorder"],
+  "documentation": "https://github.com/cdiaz2799/srp-hass-integration",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/cdiaz2799/srp-hass-integration/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
