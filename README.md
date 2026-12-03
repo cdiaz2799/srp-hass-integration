@@ -9,8 +9,13 @@ This one uses a different domain (`srp_usage`), so the two can run side by side.
 
 ## Install
 
-Copy `custom_components/srp_usage/` into your Home Assistant `config/custom_components/`
-folder, restart, then **Settings → Devices & services → Add integration → SRP Usage**.
+**HACS:** add `https://github.com/cdiaz2799/srp-hass-integration` as a custom repository
+(category *Integration*), install **SRP Usage**, and restart.
+
+**Manual:** copy `custom_components/srp_usage/` into your Home Assistant
+`config/custom_components/` folder and restart.
+
+Then go to **Settings → Devices & services → Add integration → SRP Usage**.
 
 You need your 9-digit SRP account ID and the login you use at myaccount.srpnet.com.
 The first run backfills the number of days you choose (default 90); later runs only
